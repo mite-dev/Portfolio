@@ -45,6 +45,8 @@ footer{padding:64px 0 40px}
 h1,h2,h3{font-family:Figtree,system-ui,sans-serif;font-weight:600}h1{font-size:clamp(2.6rem,8vw,4.4rem);letter-spacing:-.02em}h2{font-size:1.7rem}h3{font-size:1.25rem}
 .pic{animation:none}.pic:before{inset:-7px;background:var(--line);animation:none}
 .btn,.p,.flow b,button{border-radius:6px}.btn:hover{transform:translateY(-1px)}.p:hover{transform:none}
+footer{margin:72px 0 32px;padding:44px 24px;text-align:center;background:linear-gradient(160deg,#1d2a38,var(--panel));border:1px solid var(--line);border-top:3px solid var(--blue);border-radius:14px}
+footer h2{margin-bottom:8px}.links{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:24px 0}.links a,footer button{padding:10px 20px;border:1px solid var(--line);border-radius:6px;text-decoration:none;background:var(--bg);font-size:1rem;transition:border-color .2s,transform .2s}.links a:hover,footer button:hover{border-color:var(--blue);transform:translateY(-2px)}footer small{display:block;margin-top:28px;padding-top:18px;border-top:1px solid var(--line);color:var(--mute)}
 </style></head><body><div class="w">
 <div id="bar"></div><nav><a href="#about">About</a><a href="#do">What I do</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
 <header><div><h1>Bipul Mandal</h1><p class="role" id="role">Full stack developer, fresher</p>
@@ -71,7 +73,7 @@ h1,h2,h3{font-family:Figtree,system-ui,sans-serif;font-weight:600}h1{font-size:c
 <article class="p"><h3>Level Up, a to-do list app</h3><small>MongoDB, Express, React, Node.js</small><p>Users sign up, log in, and create and delete tasks. The backend is organised into routes, controllers, models and middleware.</p></article>
 <article class="p"><h3>Pinterest clone</h3><small>React, Node.js, Express, MongoDB</small><p>A Pinterest-inspired app with a responsive interface, login and sign-up, and a sign-up flow connected to a MongoDB backend.</p></article>
 <article class="p"><h3>Weather app</h3><small>React, Tailwind CSS, Node.js, Express</small><p>Shows current weather and forecasts, using backend endpoints that fetch data from a weather API.</p></article></section>
-<footer id="contact"><h2>Get in touch</h2><p>Email <a href="mailto:itsbipulhere@gmail.com">itsbipulhere@gmail.com</a><br>Phone <a href="tel:+919826773412">+91 98267 73412</a><br><a href="https://linkedin.com/in/bipul-mandal-b5a158299" target="_blank" rel="noopener">LinkedIn profile</a></p><button id="copy">Copy email address</button></footer>
+<footer id="contact"><h2>Let’s work together</h2><p>I’m open to internships and entry-level developer roles.</p><div class="links"><a href="mailto:itsbipulhere@gmail.com">✉️ Email me</a><a href="tel:+919826773412">📞 +91 98267 73412</a><a href="https://linkedin.com/in/bipul-mandal-b5a158299" target="_blank" rel="noopener">💼 LinkedIn</a></div><button id="copy">Copy email address</button><small>© 2026 Bipul Mandal · Indore, India</small></footer>
 </div><script>
 const bar=document.getElementById('bar');addEventListener('scroll',()=>{const d=document.documentElement;bar.style.transform=`scaleX(${d.scrollTop/(d.scrollHeight-d.clientHeight||1)})`},{passive:true});
 if(!matchMedia('(prefers-reduced-motion:reduce)').matches){const r=document.getElementById('role'),w=['Full stack developer, fresher','React developer','Node.js and Express developer'];let i=0,n=w[0].length,s=-1;(function t(){n+=s;r.textContent=w[i].slice(0,n)||'\u00a0';let d=s<0?40:80;if(n<=0){s=1;i=(i+1)%w.length}else if(n>=w[i].length){s=-1;d=1800}setTimeout(t,d)})()}
